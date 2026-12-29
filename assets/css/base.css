@@ -1,0 +1,80 @@
+:root {
+    --primary-font: "Helvetica Neue", Arial, sans-serif;
+    --secondary-font: Gotu, sans-serif;
+    --primary-color: #1b75bb;
+    --secondary-color: #f68a30;
+    --light-color-1: #f2f9fc;
+    --light-color-2: #d7eeff;
+    --dark-color: #004072;
+    --body-size: clamp(16px, 1.28vw, 18px);
+    --small-size: clamp(15px, 1.21vw, 17px);
+    --label-size: clamp(16px, 1.42vw, 20px);
+    --card-title-size: clamp(18px, 1.55vw, 22px);
+    --title-size: clamp(30px, 3.53vw, 50px);
+    --radius: 14px;
+    --shadow: 0 4px 14px rgba(11, 12, 11, .2);
+}
+
+body {
+    font: var(--body-size)/1.445 var(--primary-font);
+    color: #101010;
+}
+
+.container { width: 93%; max-width: 1304px; }
+p, h1, h2, h3, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--secondary-color); }
+a:focus-visible, button:focus-visible { outline: 3px solid #fc983e; outline-offset: 4px; }
+main [id] { scroll-margin-top: 24px; }
+section[id] { scroll-margin-top: 0; }
+img { max-width: 100%; height: auto; }
+.img-cover { display: block; width: 100%; height: 100%; object-fit: cover; }
+.secondary-bg { background: var(--light-color-1); }
+
+.title-1 { font: 400 var(--title-size)/1.2 var(--secondary-font); }
+.sub-title-1 {
+    margin-bottom: 12px;
+    color: var(--secondary-color);
+    font-size: var(--label-size);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+h3 { font-size: var(--card-title-size); line-height: 1.23; font-weight: 700; }
+
+.primary-button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    max-width: 100%;
+    min-height: 44px;
+    padding: .5em 1.5em;
+    font: 400 var(--label-size)/1.5 var(--secondary-font);
+    letter-spacing: .04em;
+    text-align: center;
+    border-radius: 80px;
+    color: white;
+    background-color: var(--primary-color);
+    transition: transform .25s, box-shadow .3s;
+}
+.primary-button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--secondary-color);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform .38s;
+}
+.primary-button:hover {
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(246, 138, 48, .32);
+}
+.primary-button:hover::before { transform: scaleX(1); transform-origin: left; }

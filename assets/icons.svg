@@ -1,0 +1,45 @@
+<!-- ============================================================
+     SVG ICON SPRITE FILE
+     File: /assets/icons.svg
+
+     Author: Samiran Roy
+     Generator: https://samiranDev.github.io/svg-to-symbol-generator/
+
+     PURPOSE:
+     - Centralized SVG icon storage using <symbol>
+     - Allows reusing icons without duplicating SVG markup
+     - Reduces HTML size and improves performance
+
+     HOW THIS FILE WORKS:
+     - Each <symbol> acts like a reusable icon template
+     - Icons are referenced via <use> from anywhere in the site
+     - SVG stays hidden but accessible to the browser
+
+     ⚠️ DO NOT REMOVE THIS FILE:
+     - All icons across the website depend on this sprite
+     - Removing or renaming breaks icons silently
+=============================================================== -->
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  style="display: none;"
+  aria-hidden="true"
+>
+
+  <!-- ============================================================
+     ADD ALL YOUR SVG <symbol> ICONS BELOW
+     (Generated using: https://samiranDev.github.io/svg-to-symbol-generator/)
+============================================================ -->
+
+<symbol id="search" viewBox="0 0 24 24">
+  <path d="M21 21l-5.2-5.2A7 7 0 1 0 5 5a7 7 0 0 0 10.8 10.8L21 21z"/>
+</symbol>
+
+<!-- Add more <symbol> icons below -->
+
+
+</svg>
+
+<!-- ============================================================
+     END SVG ICON SPRITE
+=============================================================== -->
